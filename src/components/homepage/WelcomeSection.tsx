@@ -12,7 +12,7 @@ export default function WelcomeSection() {
           {/* Kolom Kiri: Gambar */}
           <div className="w-full h-80 relative rounded-lg overflow-hidden shadow-lg">
             <Image
-              src="/images/welcome-photo.jpg" // Pastikan nama file gambar sesuai
+              src="/kepsek.png" // Pastikan nama file gambar sesuai
               alt="Sambutan Sekolah Mutiara Ibu"
               layout="fill"
               objectFit="cover"

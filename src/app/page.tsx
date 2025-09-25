@@ -12,7 +12,6 @@ export default function HomePage() {
       <WelcomeSection /> {/* 2. Tambahkan di sini */}
       <ProgramsSection />
       <CTASection />
-      {/* Nanti kita bisa tambahkan section lain di bawah ini */}
     </main>
   );
 }

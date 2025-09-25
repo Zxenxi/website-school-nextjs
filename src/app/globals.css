@@ -1,2 +1,26 @@
 @import "tailwindcss";
 
+/* In your global CSS file (e.g., globals.css) */
+
+/* For text shadow, ensuring readability */
+.text-shadow {
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+.text-shadow-sm {
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* Keyframes for the Ken Burns effect */
+@keyframes ken-burns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.1) translate(-2%, 2%);
+  }
+}
+
+/* Class to apply the animation */
+.animate-ken-burns {
+  animation: ken-burns 10s ease-in-out infinite alternate-reverse both;
+}
